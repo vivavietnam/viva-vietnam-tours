@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viva Vietnam - Discover Vietnam's True Spirit</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --vietnam-green: #4a7c59;
+            --vietnam-orange: #e67e22;
+            --vietnam-yellow: #f39c12;
+            --vietnam-blue: #3498db;
+            --vietnam-light-green: #a8d5ba;
+            --vietnam-cream: #fdf6e3;
+            --vietnam-dark: #2c3e50;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--vietnam-dark);
+        }
+        
+        .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .bg-vietnam-gradient {
+            background: linear-gradient(135deg, var(--vietnam-light-green) 0%, var(--vietnam-yellow) 50%, var(--vietnam-orange) 100%);
+        }
+        
+        .text-vietnam-green { color: var(--vietnam-green); }
+        .text-vietnam-orange { color: var(--vietnam-orange); }
+        .text-vietnam-yellow { color: var(--vietnam-yellow); }
+        .text-vietnam-blue { color: var(--vietnam-blue); }
+        
+        .bg-vietnam-green { background-color: var(--vietnam-green); }
+        .bg-vietnam-orange { background-color: var(--vietnam-orange); }
+        .bg-vietnam-yellow { background-color: var(--vietnam-yellow); }
+        .bg-vietnam-blue { background-color: var(--vietnam-blue); }
+        .bg-vietnam-cream { background-color: var(--vietnam-cream); }
+        
+        .border-vietnam-green { border-color: var(--vietnam-green); }
+        .border-vietnam-orange { border-color: var(--vietnam-orange); }
+        
+        .tour-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--vietnam-green);
+        }
+        
+        .tour-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-left-color: var(--vietnam-orange);
+        }
+        
+        .hero-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .icon-vietnam {
+            background: linear-gradient(45deg, var(--vietnam-green), var(--vietnam-blue));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .section-divider {
+            background: linear-gradient(90deg, transparent, var(--vietnam-green), transparent);
+            height: 2px;
+            margin: 2rem 0;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-4">
+                <img src="https://page.gensparksite.com/v1/base64_upload/a7e2e045151074f327fd16592f533350" alt="Viva Vietnam Logo" class="h-12 w-12">
+                <div>
+                    <h1 class="font-display text-2xl font-bold text-vietnam-green">VIVA VIETNAM</h1>
+                    <p class="text-sm text-gray-600">Discover Vietnam's True Spirit</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#tours" class="text-vietnam-green hover:text-vietnam-orange transition-colors">Tours</a>
+                <a href="#destinations" class="text-vietnam-green hover:text-vietnam-orange transition-colors">Destinations</a>
+                <a href="#about" class="text-vietnam-green hover:text-vietnam-orange transition-colors">About</a>
+                <a href="#contact" class="text-vietnam-green hover:text-vietnam-orange transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-vietnam-gradient hero-pattern py-20">
+        <div class="container mx-auto px-4 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-display text-5xl md:text-6xl font-bold text-white mb-6">
+                    Discover Vietnam's True Spirit
+                </h2>
+                <p class="text-xl text-white mb-8 leading-relaxed">
+                    Immerse yourself in authentic Vietnamese culture through carefully crafted experiences that reveal the heart and soul of this beautiful nation.
+                </p>
+                <div class="flex justify-center space-x-4 text-white">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold">50+</div>
+                        <div class="text-sm opacity-90">Unique Tours</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold">3</div>
+                        <div class="text-sm opacity-90">Major Cities</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold">4.6★</div>
+                        <div class="text-sm opacity-90">Average Rating</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h3 class="font-display text-3xl font-bold text-vietnam-green mb-6">About Viva Vietnam</h3>
+                <p class="text-lg text-gray-700 mb-8">
+                    Viva Vietnam is a premier tour agency based in Vietnam, specializing in crafting unforgettable journeys for international travelers. Whether you're exploring iconic landmarks, discovering hidden gems, or immersing yourself in local culture, we provide authentic experiences that showcase the true spirit of Vietnam.
+                </p>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <i class="fas fa-heart text-4xl text-vietnam-orange mb-4"></i>
+                        <h4 class="font-semibold text-vietnam-green mb-2">Authentic Experiences</h4>
+                        <p class="text-gray-600">Real Vietnamese culture and traditions</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-users text-4xl text-vietnam-blue mb-4"></i>
+                        <h4 class="font-semibold text-vietnam-green mb-2">Local Guides</h4>
+                        <p class="text-gray-600">Knowledgeable local experts</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-star text-4xl text-vietnam-yellow mb-4"></i>
+                        <h4 class="font-semibold text-vietnam-green mb-2">Quality Service</h4>
+                        <p class="text-gray-600">Exceptional customer satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Overview -->
+    <section id="destinations" class="py-16 bg-vietnam-cream">
+        <div class="container mx-auto px-4">
+            <h3 class="font-display text-3xl font-bold text-vietnam-green text-center mb-12">Explore Vietnam with Us</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Ho Chi Minh City -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-city text-5xl text-vietnam-orange mb-4"></i>
+                        <h4 class="font-display text-2xl font-bold text-vietnam-green">Ho Chi Minh City</h4>
+                        <p class="text-gray-600">The bustling heart of modern Vietnam</p>
+                    </div>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Night Walking Tours</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Historical Journey Tours</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Street Food Adventures</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Shopping Experiences</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Cultural Workshops</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> River Cruises</li>
+                    </ul>
+                </div>
+
+                <!-- Da Nang -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-mountain text-5xl text-vietnam-blue mb-4"></i>
+                        <h4 class="font-display text-2xl font-bold text-vietnam-green">Da Nang</h4>
+                        <p class="text-gray-600">Central Vietnam's coastal gem</p>
+                    </div>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> City Guided Tours</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Iconic Landmarks</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Ao Dai Cultural Shows</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Dragon Bridge</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Linh Ứng Pagoda</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Night Markets</li>
+                    </ul>
+                </div>
+
+                <!-- Hanoi -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-landmark text-5xl text-vietnam-yellow mb-4"></i>
+                        <h4 class="font-display text-2xl font-bold text-vietnam-green">Hanoi</h4>
+                        <p class="text-gray-600">Vietnam's historic capital</p>
+                    </div>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Timeless Charm Tours</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Ho Chi Minh Complex</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Temple of Literature</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Old Quarter Walking</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Hidden Gems</li>
+                        <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-2"></i> Cultural Heritage</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Section -->
+    <section id="tours" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h3 class="font-display text-3xl font-bold text-vietnam-green text-center mb-12">Our Featured Tours</h3>
+            
+            <!-- Ho Chi Minh City Tours -->
+            <div class="mb-16">
+                <h4 class="font-display text-2xl font-semibold text-vietnam-orange mb-8 flex items-center">
+                    <i class="fas fa-city mr-3"></i> Ho Chi Minh City Experiences
+                </h4>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-moon text-2xl text-vietnam-blue"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.6★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Night Walking Tour with Hidden Gems</h5>
+                        <p class="text-gray-600 text-sm mb-4">Experience the magic of Saigon at night. Explore Nguyễn Huệ Walking Street, Bùi Viện Street, and discover hidden gems in District 1.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $16.63</span>
+                            <a href="https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-night-walking-tour-with-hidden-gem-stop-t1069173/" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-history text-2xl text-vietnam-orange"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.5★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Historical Journey Guided Tour</h5>
+                        <p class="text-gray-600 text-sm mb-4">Explore the history of Saigon with visits to Independence Palace, War Remnants Museum, and the Secret Weapon Bunker.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $25.00</span>
+                            <a href="https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-historical-journey-guided-tour-in-saigon-t890026/" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-ship text-2xl text-vietnam-blue"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.6★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Saigon River Sightseeing Cruise</h5>
+                        <p class="text-gray-600 text-sm mb-4">A 45-minute river cruise offering stunning views of Ho Chi Minh City from the water. Small group experience.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $16.63</span>
+                            <a href="#" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-utensils text-2xl text-vietnam-orange"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.7★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Hidden Gems Street Food Walking Tour</h5>
+                        <p class="text-gray-600 text-sm mb-4">Discover Saigon's hidden street food gems with a local guide. Sample iconic dishes and explore vibrant markets.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $35.00</span>
+                            <a href="#" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-ring text-2xl text-vietnam-yellow"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.8★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Silver Ring Jewelry Workshop</h5>
+                        <p class="text-gray-600 text-sm mb-4">Craft your own silver ring in a hands-on workshop. Learn traditional silversmithing techniques from skilled artisans.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $45.00</span>
+                            <a href="https://eiffel-tower.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-silver-ring-jewelry-workshop-t1070780/" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-shopping-bag text-2xl text-vietnam-green"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.4★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Shopping Tour with Local Guide</h5>
+                        <p class="text-gray-600 text-sm mb-4">Embark on a shopping adventure visiting Ben Thanh Market, Saigon Square, and discover hidden shopping gems.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $28.00</span>
+                            <a href="https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-shopping-tour-with-local-guide-t873571/" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-divider"></div>
+
+            <!-- Da Nang Tours -->
+            <div class="mb-16">
+                <h4 class="font-display text-2xl font-semibold text-vietnam-orange mb-8 flex items-center">
+                    <i class="fas fa-mountain mr-3"></i> Da Nang Adventures
+                </h4>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-map-marked-alt text-2xl text-vietnam-blue"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.5★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">City Guided Tour with Iconic Spots</h5>
+                        <p class="text-gray-600 text-sm mb-4">Discover Da Nang's landmarks on a half-day tour. Visit APEC Park, Dragon Bridge, Linh Ứng Pagoda, and Da Nang Cathedral.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $32.00</span>
+                            <a href="https://www.getyourguide.com/da-nang-l939/da-nang-city-guided-tour-with-iconic-spots-t1066566/" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-theater-masks text-2xl text-vietnam-orange"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.7★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Ao Dai Show with City Tour</h5>
+                        <p class="text-gray-600 text-sm mb-4">Experience Vietnamese culture through the Ao Dai Show, featuring traditional martial arts, folk dances, and imperial court fashion.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $48.00</span>
+                            <a href="https://eiffel-tower.getyourguide.com/da-nang-l939/da-nang-ao-dai-show-with-city-tour-and-night-market-t1071605/" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-dragon text-2xl text-vietnam-yellow"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.6★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Dragon Bridge & Night Market</h5>
+                        <p class="text-gray-600 text-sm mb-4">Visit the iconic Dragon Bridge and explore local night markets. Perfect combination of sightseeing and cultural immersion.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $25.00</span>
+                            <a href="#" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-divider"></div>
+
+            <!-- Hanoi Tours -->
+            <div class="mb-16">
+                <h4 class="font-display text-2xl font-semibold text-vietnam-orange mb-8 flex items-center">
+                    <i class="fas fa-landmark mr-3"></i> Hanoi Heritage Tours
+                </h4>
+                <div class="grid md:grid-cols-2 lg:grid-3 gap-6">
+                    
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-university text-2xl text-vietnam-green"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.8★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Timeless Charm of Vietnam</h5>
+                        <p class="text-gray-600 text-sm mb-4">Discover Hanoi's rich history on a full-day tour. Visit Ho Chi Minh Complex, Temple of Literature, and historical landmarks.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $42.00</span>
+                            <a href="https://www.getyourguide.com/hanoi-l205/hanoi-city-tour-discover-the-timeless-charm-of-vietnam-t891902/" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-walking text-2xl text-vietnam-blue"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.6★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Old Quarter Walking Tour</h5>
+                        <p class="text-gray-600 text-sm mb-4">Explore Hanoi's Old Quarter with hidden gems. Visit legendary cafés, historic houses, and traditional tea houses.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $28.00</span>
+                            <a href="#" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-train text-2xl text-vietnam-orange"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.7★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">City Highlights with Train Street</h5>
+                        <p class="text-gray-600 text-sm mb-4">Morning or afternoon city tour featuring Ho Chi Minh Mausoleum and the famous Train Street experience.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $35.00</span>
+                            <a href="#" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Special Experiences -->
+            <div class="mb-16">
+                <h4 class="font-display text-2xl font-semibold text-vietnam-orange mb-8 flex items-center">
+                    <i class="fas fa-star mr-3"></i> Special Cultural Experiences
+                </h4>
+                <div class="grid md:grid-cols-2 gap-6">
+                    
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-pray text-2xl text-vietnam-blue"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.9★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Five Faiths of Saigon Guided Tour</h5>
+                        <p class="text-gray-600 text-sm mb-4">Discover the spiritual diversity of Ho Chi Minh City. Visit 5 religious landmarks representing Buddhism, Christianity, Taoism, and more in this unique interfaith journey.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $38.00</span>
+                            <a href="#" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="tour-card bg-white rounded-lg shadow-md p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <i class="fas fa-leaf text-2xl text-vietnam-green"></i>
+                            <span class="bg-vietnam-yellow text-white px-2 py-1 rounded text-xs">4.5★</span>
+                        </div>
+                        <h5 class="font-semibold text-lg text-vietnam-green mb-2">Traditional Medicine Museum Tour</h5>
+                        <p class="text-gray-600 text-sm mb-4">Explore Vietnam's healing traditions at the Museum of Traditional Vietnamese Medicine. Discover over 3,000 artifacts and learn about ancient remedies.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-vietnam-orange font-semibold">From $22.00</span>
+                            <a href="https://eiffel-tower.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-traditional-medicine-museum-guided-tour-t1071216/" class="bg-vietnam-green text-white px-4 py-2 rounded text-sm hover:bg-opacity-90">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16 bg-vietnam-cream">
+        <div class="container mx-auto px-4">
+            <h3 class="font-display text-3xl font-bold text-vietnam-green text-center mb-12">Why Choose Viva Vietnam?</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <div class="text-center">
+                    <div class="bg-vietnam-green text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-certificate text-2xl"></i>
+                    </div>
+                    <h4 class="font-semibold text-vietnam-green mb-2">Authentic Experiences</h4>
+                    <p class="text-gray-600 text-sm">Genuine Vietnamese culture, not tourist traps. We showcase the real Vietnam through local eyes.</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-vietnam-orange text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-2xl"></i>
+                    </div>
+                    <h4 class="font-semibold text-vietnam-green mb-2">Expert Local Guides</h4>
+                    <p class="text-gray-600 text-sm">Passionate locals who know hidden gems and share fascinating stories about their homeland.</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-vietnam-blue text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-clock text-2xl"></i>
+                    </div>
+                    <h4 class="font-semibold text-vietnam-green mb-2">Flexible Scheduling</h4>
+                    <p class="text-gray-600 text-sm">Tours available throughout the day to fit your schedule, with options for all group sizes.</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-vietnam-yellow text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-award text-2xl"></i>
+                    </div>
+                    <h4 class="font-semibold text-vietnam-green mb-2">Award-Winning Service</h4>
+                    <p class="text-gray-600 text-sm">Consistently rated 4.6+ stars by thousands of satisfied travelers on GetYourGuide.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Information -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h3 class="font-display text-3xl font-bold text-vietnam-green text-center mb-8">Booking Information</h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h4 class="font-semibold text-xl text-vietnam-orange mb-4">What's Included</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-3"></i>Professional local guide</li>
+                            <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-3"></i>Small group experiences</li>
+                            <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-3"></i>Cultural insights and stories</li>
+                            <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-3"></i>Entry fees (where applicable)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-vietnam-green mr-3"></i>Safety equipment</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold text-xl text-vietnam-orange mb-4">Booking Details</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-center"><i class="fas fa-mobile-alt text-vietnam-blue mr-3"></i>Mobile tickets accepted</li>
+                            <li class="flex items-center"><i class="fas fa-times-circle text-vietnam-blue mr-3"></i>Free cancellation available</li>
+                            <li class="flex items-center"><i class="fas fa-language text-vietnam-blue mr-3"></i>Multiple language options</li>
+                            <li class="flex items-center"><i class="fas fa-wheelchair text-vietnam-blue mr-3"></i>Accessibility information provided</li>
+                            <li class="flex items-center"><i class="fas fa-camera text-vietnam-blue mr-3"></i>Photo opportunities included</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-vietnam-gradient rounded-lg p-8 text-center text-white">
+                    <h4 class="font-display text-2xl font-bold mb-4">Ready to Discover Vietnam's True Spirit?</h4>
+                    <p class="text-lg mb-6">Join thousands of satisfied travelers who have experienced authentic Vietnam with us</p>
+                    <a href="https://www.getyourguide.com/en-gb/viva-vietnam-s504935/" class="bg-white text-vietnam-green px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors inline-block">
+                        View All Tours on GetYourGuide
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-vietnam-cream">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h3 class="font-display text-3xl font-bold text-vietnam-green mb-8">Get in Touch</h3>
+                <p class="text-lg text-gray-700 mb-8">
+                    Have questions about our tours or need custom itinerary planning? Our local experts are here to help you create unforgettable Vietnamese memories.
+                </p>
+                
+                <div class="grid md:grid-cols-3 gap-8 mb-12">
+                    <div class="text-center">
+                        <i class="fas fa-map-marker-alt text-3xl text-vietnam-orange mb-4"></i>
+                        <h4 class="font-semibold text-vietnam-green mb-2">Location</h4>
+                        <p class="text-gray-600">Based in Vietnam<br>Serving all major cities</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-phone text-3xl text-vietnam-blue mb-4"></i>
+                        <h4 class="font-semibold text-vietnam-green mb-2">Contact</h4>
+                        <p class="text-gray-600">Available through<br>GetYourGuide platform</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-envelope text-3xl text-vietnam-yellow mb-4"></i>
+                        <h4 class="font-semibold text-vietnam-green mb-2">Support</h4>
+                        <p class="text-gray-600">24/7 customer service<br>Multi-language support</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg p-6 shadow-md">
+                    <h4 class="font-semibold text-xl text-vietnam-green mb-4">Connect With Us</h4>
+                    <p class="text-gray-600 mb-6">Follow our adventures and get travel inspiration from Vietnam</p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="#" class="bg-vietnam-blue text-white p-3 rounded-full hover:bg-opacity-90">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-vietnam-orange text-white p-3 rounded-full hover:bg-opacity-90">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="bg-vietnam-green text-white p-3 rounded-full hover:bg-opacity-90">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                        <a href="#" class="bg-vietnam-yellow text-white p-3 rounded-full hover:bg-opacity-90">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-vietnam-green text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="https://page.gensparksite.com/v1/base64_upload/a7e2e045151074f327fd16592f533350" alt="Viva Vietnam Logo" class="h-10 w-10">
+                        <div>
+                            <h3 class="font-display text-xl font-bold">VIVA VIETNAM</h3>
+                            <p class="text-sm opacity-90">Discover Vietnam's True Spirit</p>
+                        </div>
+                    </div>
+                    <p class="text-sm opacity-80">
+                        Authentic Vietnamese experiences crafted by local experts. Join us in discovering the true spirit of Vietnam.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Destinations</h4>
+                    <ul class="space-y-2 text-sm opacity-90">
+                        <li><a href="#" class="hover:text-vietnam-yellow">Ho Chi Minh City</a></li>
+                        <li><a href="#" class="hover:text-vietnam-yellow">Da Nang</a></li>
+                        <li><a href="#" class="hover:text-vietnam-yellow">Hanoi</a></li>
+                        <li><a href="#" class="hover:text-vietnam-yellow">All Tours</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Experience Types</h4>
+                    <ul class="space-y-2 text-sm opacity-90">
+                        <li><a href="#" class="hover:text-vietnam-yellow">City Tours</a></li>
+                        <li><a href="#" class="hover:text-vietnam-yellow">Cultural Shows</a></li>
+                        <li><a href="#" class="hover:text-vietnam-yellow">Food Tours</a></li>
+                        <li><a href="#" class="hover:text-vietnam-yellow">Workshops</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm opacity-90">
+                        <li><a href="#about" class="hover:text-vietnam-yellow">About Us</a></li>
+                        <li><a href="https://www.getyourguide.com/en-gb/viva-vietnam-s504935/" class="hover:text-vietnam-yellow">Book Tours</a></li>
+                        <li><a href="#contact" class="hover:text-vietnam-yellow">Contact</a></li>
+                        <li><a href="#" class="hover:text-vietnam-yellow">Reviews</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white border-opacity-20 pt-8 text-center">
+                <p class="text-sm opacity-80">
+                    © 2024 Viva Vietnam. All rights reserved. | Tours available through GetYourGuide platform
+                </p>
+                <p class="text-xs opacity-70 mt-2">
+                    Crafting authentic Vietnamese experiences since our establishment
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
